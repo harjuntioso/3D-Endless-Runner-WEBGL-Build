@@ -21,8 +21,6 @@ Math 3D Runner adalah game edukasi 3D bergenre **endless runner** yang dikembang
 
 **Yusuf Harjuntioso**
 
-Mahasiswa Informatika & Game Developer
-
 ---
 
 ## 📄 Lisensi
